@@ -68,5 +68,40 @@ color: black;
   border-radius: 50px;
   font-size: 20px;
   padding: 10px 20px;
+  width: 200px;
+  height: 70px;
   font-weight: bold;
+}
+#buy:hover{
+  background-color: transparent;
+  color: tomato;
+  border: 2px solid tomato;
+  cursor: pointer;
+}
+#order{
+  border: none;
+  background-color: transparent;
+  font-size: 22px;
+  font-weight: bold;
+}
+#order:hover{
+  color: rgb(255, 174, 61)
+}
+.sandwich{
+  width: 700px;
+  margin-top: -450px;
+  margin-left: 1000px;
+}
+
+.hero{
+ margin-left: 100px;
+}
+
+.btns{
+  margin-bottom: 10px;
+}
+.arrow{
+  margin-left: 750px;
+  margin-bottom:-200px;
+  width: 300px;
 }
